@@ -7,7 +7,7 @@
 #### How sequential DNA data is handled
 
 1. Sending is entered to the database and gets a new stemnumber
-2  Laboratory assistant isolate DNA and marks it with stemnumber
+2.  Laboratory assistant isolate DNA and marks it with stemnumber
 3. A batch of isolated DNA is sent to sequencing (~every three month)
 4. When sequencing is finished DNA sequence files are available
 5. Sequence files are manually assembled fo FAS-files. Each file is then named xxx.fas, where xxx=stemnumber.
